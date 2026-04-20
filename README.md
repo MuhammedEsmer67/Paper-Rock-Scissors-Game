@@ -73,21 +73,6 @@ The program allows a player to compete against the computer, which makes random 
 
 ---
 
-## Getting Started
-
-1. Clone the repository:
-   git clone https://github.com/your-username/rock-paper-scissors-cpp.git
-
-2. Open the project in your IDE (VS Code or Visual Studio)
-
-3. Compile the program:
-   g++ main.cpp -o game
-
-4. Run the executable:
-   ./game
-
----
-
 ## Learning Objectives
 
 * Practice function decomposition
@@ -101,6 +86,6 @@ The program allows a player to compete against the computer, which makes random 
 ## Getting Started
 
 1. Clone the repository
-2. Open `BankManagementSystem.sln` in Visual Studio 2022
+2. Open `RockPaperScissorsGame.sln` in Visual Studio 2022
 3. Build the solution (Ctrl + Shift + B)
 4. Run the project (F5)
