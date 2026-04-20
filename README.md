@@ -3,8 +3,8 @@
 A simple yet well-structured Rock–Paper–Scissors game built in C++ using a functional programming approach, focusing on clean code organization and core programming fundamentals.
 
 ![C++](https://img.shields.io/badge/C%2B%2B-Functional-blue)
-![Level](https://img.shields.io/badge/Level-Beginner-green)
-![IDE](https://img.shields.io/badge/IDE-VS%20Code%20%2F%20Visual%20Studio-informational)
+![Platform](https://img.shields.io/badge/Platform-Windows-informational)
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio%202022-purple)
 
 ---
 
